@@ -31,4 +31,4 @@
 - [aws-deploy-demo](https://github.com/woohyuk99/aws-deploy-demo): AWS 배포 실습
 
 ## Contact
-- Email: qusdngur1008@gmail.com
+- Email: qusdngur1008@naver.com
